@@ -1,0 +1,40 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ML System API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/v1/datasets": {
+      "get": {
+        "summary": "List datasets"
+      },
+      "post": {
+        "summary": "Create dataset"
+      }
+    },
+    "/v1/models": {
+      "get": {
+        "summary": "List registered models"
+      },
+      "post": {
+        "summary": "Register model"
+      }
+    },
+    "/v1/train": {
+      "post": {
+        "summary": "Create training job"
+      }
+    },
+    "/v1/predict": {
+      "post": {
+        "summary": "Run model inference"
+      }
+    },
+    "/v1/monitoring": {
+      "get": {
+        "summary": "Read monitoring metrics"
+      }
+    }
+  }
+}

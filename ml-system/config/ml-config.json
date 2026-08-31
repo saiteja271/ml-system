@@ -1,0 +1,20 @@
+{
+  "project": "ml-system",
+  "environment": "development",
+  "training": {
+    "default_framework": "pytorch",
+    "max_gpu": 16,
+    "timeout_minutes": 240
+  },
+  "serving": {
+    "autoscaling": {
+      "min": 2,
+      "max": 20
+    },
+    "target_latency_ms": 100
+  },
+  "monitoring": {
+    "drift_threshold": 0.05,
+    "error_rate_threshold": 0.02
+  }
+}
